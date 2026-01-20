@@ -2,7 +2,7 @@
   {
     "name": "관리자",
     "email": "admin@breadmap.co.kr",
-    "password": "1234",
+    "password": "test1234!",
     "nickname": "admin",
     "phone": "010-1111-1111",
     "isAdmin": true
@@ -10,7 +10,7 @@
   {
     "name": "사용자1",
     "email": "user1@breadmap.co.kr",
-    "password": "1234",
+    "password": "test1234!",
     "nickname": "user",
     "phone": "010-1112-1112",
     "isAdmin": false
